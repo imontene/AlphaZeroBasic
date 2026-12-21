@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560">
+<defs>
+  <style>
+    .bg { fill: #0f172a; }
+    .card { fill: #1e293b; rx: 12; }
+    .title { font: 700 20px "Segoe UI", Arial, sans-serif; fill: #f8fafc; }
+    .sub { font: 400 13px "Segoe UI", Arial, sans-serif; fill: #94a3b8; }
+    .sec { font: 700 15px "Segoe UI", Arial, sans-serif; fill: #e2e8f0; }
+    .lbl { font: 600 12.5px "Segoe UI", Arial, sans-serif; fill: #e2e8f0; }
+    .val { font: 600 12px "Consolas", monospace; fill: #f8fafc; }
+    .spd { font: 700 11.5px "Consolas", monospace; fill: #38bdf8; }
+    .axis { font: 400 11px "Consolas", monospace; fill: #64748b; }
+    .grid { stroke: #334155; stroke-width: 1; stroke-dasharray: 3,3; }
+  </style>
+</defs>
+<rect class="bg" width="960" height="560"/>
+<text x="32" y="38" class="title">AlphaZeroBasic — Comparativa de Tiempos (Escala Logarítmica)</text>
+<text x="32" y="58" class="sub">Carga estándar idéntica · Menor tiempo es mejor · Speedup relativo a Python (Puro)</text>
+<rect x="24" y="78" width="912" height="224" class="card"/>
+<text x="42" y="104" class="sec">Tic-Tac-Toe (3×3 · 4 iters × 10 partidas × 40 sims)</text>
+<line x1="195.0" y1="116" x2="195.0" y2="274" class="grid"/>
+<text x="195.0" y="290" text-anchor="middle" class="axis">10ms</text>
+<line x1="327.5" y1="116" x2="327.5" y2="274" class="grid"/>
+<text x="327.5" y="290" text-anchor="middle" class="axis">100ms</text>
+<line x1="460.0" y1="116" x2="460.0" y2="274" class="grid"/>
+<text x="460.0" y="290" text-anchor="middle" class="axis">1s</text>
+<line x1="592.5" y1="116" x2="592.5" y2="274" class="grid"/>
+<text x="592.5" y="290" text-anchor="middle" class="axis">10s</text>
+<line x1="725.0" y1="116" x2="725.0" y2="274" class="grid"/>
+<text x="725.0" y="290" text-anchor="middle" class="axis">100s</text>
+<text x="185" y="136" text-anchor="end" class="lbl">Python (Puro)</text>
+<rect x="195" y="122" width="436.0" height="18" rx="4" fill="#E74C3C"/>
+<text x="639.0" y="135" class="val">19.51 s</text>
+<text x="916" y="135" text-anchor="end" class="spd">1.0×</text>
+<text x="185" y="161" text-anchor="end" class="lbl">Python (NumPy)</text>
+<rect x="195" y="147" width="318.6" height="18" rx="4" fill="#F39C12"/>
+<text x="521.6" y="160" class="val">2.54 s</text>
+<text x="916" y="160" text-anchor="end" class="spd">7.7×</text>
+<text x="185" y="186" text-anchor="end" class="lbl">Rust (--release)</text>
+<rect x="195" y="172" width="153.1" height="18" rx="4" fill="#D35400"/>
+<text x="356.1" y="185" class="val">143.0 ms</text>
+<text x="916" y="185" text-anchor="end" class="spd">136.4×</text>
+<text x="185" y="211" text-anchor="end" class="lbl">C++20 (-O3 IEEE)</text>
+<rect x="195" y="197" width="148.7" height="18" rx="4" fill="#2980B9"/>
+<text x="351.7" y="210" class="val">132.6 ms</text>
+<text x="916" y="210" text-anchor="end" class="spd">147.1×</text>
+<text x="185" y="236" text-anchor="end" class="lbl">C++20 (-ffast-math)</text>
+<rect x="195" y="222" width="116.9" height="18" rx="4" fill="#1ABC9C"/>
+<text x="319.9" y="235" class="val">76.3 ms</text>
+<text x="916" y="235" text-anchor="end" class="spd">255.8×</text>
+<text x="185" y="261" text-anchor="end" class="lbl">x86-64 ASM (SSE2)</text>
+<rect x="195" y="247" width="125.3" height="18" rx="4" fill="#8E44AD"/>
+<text x="328.3" y="260" class="val">88.3 ms</text>
+<text x="916" y="260" text-anchor="end" class="spd">220.9×</text>
+<rect x="24" y="320" width="912" height="224" class="card"/>
+<text x="42" y="346" class="sec">Cuatro en Raya / Connect-4 (6×7 · 3 iters × 6 partidas × 30 sims)</text>
+<line x1="195.0" y1="358" x2="195.0" y2="516" class="grid"/>
+<text x="195.0" y="532" text-anchor="middle" class="axis">10ms</text>
+<line x1="327.5" y1="358" x2="327.5" y2="516" class="grid"/>
+<text x="327.5" y="532" text-anchor="middle" class="axis">100ms</text>
+<line x1="460.0" y1="358" x2="460.0" y2="516" class="grid"/>
+<text x="460.0" y="532" text-anchor="middle" class="axis">1s</text>
+<line x1="592.5" y1="358" x2="592.5" y2="516" class="grid"/>
+<text x="592.5" y="532" text-anchor="middle" class="axis">10s</text>
+<line x1="725.0" y1="358" x2="725.0" y2="516" class="grid"/>
+<text x="725.0" y="532" text-anchor="middle" class="axis">100s</text>
+<text x="185" y="378" text-anchor="end" class="lbl">Python (Puro)</text>
+<rect x="195" y="364" width="440.3" height="18" rx="4" fill="#E74C3C"/>
+<text x="643.3" y="377" class="val">21.06 s</text>
+<text x="916" y="377" text-anchor="end" class="spd">1.0×</text>
+<text x="185" y="403" text-anchor="end" class="lbl">Python (NumPy)</text>
+<rect x="195" y="389" width="321.2" height="18" rx="4" fill="#F39C12"/>
+<text x="524.2" y="402" class="val">2.66 s</text>
+<text x="916" y="402" text-anchor="end" class="spd">7.9×</text>
+<text x="185" y="428" text-anchor="end" class="lbl">Rust (--release)</text>
+<rect x="195" y="414" width="181.4" height="18" rx="4" fill="#D35400"/>
+<text x="384.4" y="427" class="val">234.1 ms</text>
+<text x="916" y="427" text-anchor="end" class="spd">90.0×</text>
+<text x="185" y="453" text-anchor="end" class="lbl">C++20 (-O3 IEEE)</text>
+<rect x="195" y="439" width="174.4" height="18" rx="4" fill="#2980B9"/>
+<text x="377.4" y="452" class="val">207.0 ms</text>
+<text x="916" y="452" text-anchor="end" class="spd">101.7×</text>
+<text x="185" y="478" text-anchor="end" class="lbl">C++20 (-ffast-math)</text>
+<rect x="195" y="464" width="145.6" height="18" rx="4" fill="#1ABC9C"/>
+<text x="348.6" y="477" class="val">125.6 ms</text>
+<text x="916" y="477" text-anchor="end" class="spd">167.6×</text>
+<text x="185" y="503" text-anchor="end" class="lbl">x86-64 ASM (SSE2)</text>
+<rect x="195" y="489" width="147.6" height="18" rx="4" fill="#8E44AD"/>
+<text x="350.6" y="502" class="val">130.0 ms</text>
+<text x="916" y="502" text-anchor="end" class="spd">162.0×</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480">
+<defs>
+  <style>
+    .bg { fill: #0f172a; }
+    .card { fill: #1e293b; rx: 12; }
+    .title { font: 700 20px "Segoe UI", Arial, sans-serif; fill: #f8fafc; }
+    .sub { font: 400 13px "Segoe UI", Arial, sans-serif; fill: #94a3b8; }
+    .sec { font: 700 15px "Segoe UI", Arial, sans-serif; fill: #e2e8f0; }
+    .lbl { font: 600 12.5px "Segoe UI", Arial, sans-serif; fill: #e2e8f0; }
+    .val { font: 600 12px "Consolas", monospace; fill: #f8fafc; }
+    .leg { font: 600 12px "Segoe UI", Arial, sans-serif; fill: #cbd5e1; }
+  </style>
+</defs>
+<rect class="bg" width="960" height="480"/>
+<text x="32" y="38" class="title">Carga Intensiva — Desglose por Fase (Lenguajes Compilados)</text>
+<text x="32" y="58" class="sub">Escala lineal (ms) · Self-Play (MCTS) + Entrenamiento (SGD) + Evaluación Arena</text>
+<rect x="610" y="28" width="14" height="14" rx="3" fill="#3b82f6"/>
+<text x="630" y="40" class="leg">Self-Play (MCTS)</text>
+<rect x="750" y="28" width="14" height="14" rx="3" fill="#10b981"/>
+<text x="770" y="40" class="leg">Entrenamiento</text>
+<rect x="868" y="28" width="14" height="14" rx="3" fill="#f59e0b"/>
+<text x="888" y="40" class="leg">Eval</text>
+<rect x="24" y="78" width="912" height="184" class="card"/>
+<text x="42" y="104" class="sec">Tic-Tac-Toe Intensivo (10 iters × 30 partidas × 80 sims · 40 eval)</text>
+<text x="185" y="138" text-anchor="end" class="lbl">Rust (--release)</text>
+<rect x="195.0" y="122" width="205.5" height="22" rx="3" fill="#3b82f6"/>
+<rect x="400.5" y="122" width="346.7" height="22" rx="3" fill="#10b981"/>
+<rect x="747.2" y="122" width="8.1" height="22" rx="3" fill="#f59e0b"/>
+<text x="765.3" y="137" class="val">2.45 s (193,046 sim/s)</text>
+<text x="185" y="170" text-anchor="end" class="lbl">C++20 (-O3 IEEE)</text>
+<rect x="195.0" y="154" width="184.4" height="22" rx="3" fill="#3b82f6"/>
+<rect x="379.4" y="154" width="297.3" height="22" rx="3" fill="#10b981"/>
+<rect x="676.8" y="154" width="6.8" height="22" rx="3" fill="#f59e0b"/>
+<text x="693.5" y="169" class="val">2.14 s (215,079 sim/s)</text>
+<text x="185" y="202" text-anchor="end" class="lbl">C++20 (-ffast-math)</text>
+<rect x="195.0" y="186" width="84.8" height="22" rx="3" fill="#3b82f6"/>
+<rect x="279.8" y="186" width="195.5" height="22" rx="3" fill="#10b981"/>
+<rect x="475.4" y="186" width="3.2" height="22" rx="3" fill="#f59e0b"/>
+<text x="488.6" y="201" class="val">1.24 s (467,596 sim/s)</text>
+<text x="185" y="234" text-anchor="end" class="lbl">x86-64 ASM (SSE2)</text>
+<rect x="195.0" y="218" width="107.3" height="22" rx="3" fill="#3b82f6"/>
+<rect x="302.3" y="218" width="284.6" height="22" rx="3" fill="#10b981"/>
+<rect x="586.9" y="218" width="4.3" height="22" rx="3" fill="#f59e0b"/>
+<text x="601.2" y="233" class="val">1.74 s (369,570 sim/s)</text>
+<rect x="24" y="276" width="912" height="184" class="card"/>
+<text x="42" y="302" class="sec">Connect-4 Intensivo (8 iters × 15 partidas × 60 sims · 20 eval)</text>
+<text x="185" y="336" text-anchor="end" class="lbl">Rust (--release)</text>
+<rect x="195.0" y="320" width="307.9" height="22" rx="3" fill="#3b82f6"/>
+<rect x="502.9" y="320" width="233.7" height="22" rx="3" fill="#10b981"/>
+<rect x="736.6" y="320" width="18.3" height="22" rx="3" fill="#f59e0b"/>
+<text x="765.0" y="335" class="val">3.30 s (73,742 sim/s)</text>
+<text x="185" y="368" text-anchor="end" class="lbl">C++20 (-O3 IEEE)</text>
+<rect x="195.0" y="352" width="286.2" height="22" rx="3" fill="#3b82f6"/>
+<rect x="481.2" y="352" width="199.7" height="22" rx="3" fill="#10b981"/>
+<rect x="680.8" y="352" width="13.8" height="22" rx="3" fill="#f59e0b"/>
+<text x="704.6" y="367" class="val">2.95 s (79,129 sim/s)</text>
+<text x="185" y="400" text-anchor="end" class="lbl">C++20 (-ffast-math)</text>
+<rect x="195.0" y="384" width="128.5" height="22" rx="3" fill="#3b82f6"/>
+<rect x="323.5" y="384" width="123.5" height="22" rx="3" fill="#10b981"/>
+<rect x="446.9" y="384" width="6.6" height="22" rx="3" fill="#f59e0b"/>
+<text x="463.6" y="399" class="val">1.54 s (176,282 sim/s)</text>
+<text x="185" y="432" text-anchor="end" class="lbl">x86-64 ASM (SSE2)</text>
+<rect x="195.0" y="416" width="151.7" height="22" rx="3" fill="#3b82f6"/>
+<rect x="346.7" y="416" width="168.8" height="22" rx="3" fill="#10b981"/>
+<rect x="515.5" y="416" width="7.6" height="22" rx="3" fill="#f59e0b"/>
+<text x="533.1" y="431" class="val">1.93 s (149,273 sim/s)</text>
+</svg>

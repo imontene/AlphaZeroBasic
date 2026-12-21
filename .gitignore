@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# C++ / ASM build outputs
+*.exe
+*.o
+*.obj
+*.out
+cpp/build/
+asm/build/
+
+# Rust
+rust/target/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
