@@ -18,8 +18,19 @@ str_flag_lr:        .asciz "--lr"
 str_flag_cpuct:     .asciz "--cpuct"
 str_flag_seed:      .asciz "--seed"
 str_flag_json:      .asciz "--json"
+str_flag_trace:     .asciz "--trace"
 str_ttt:            .asciz "ttt"
 str_c4:             .asciz "c4"
+
+fmt_t_iter:         .asciz "TRACE {\"iter\":%d,"
+fmt_t_sp:           .asciz "\"sp_ms\":%.3f,"
+fmt_t_tr:           .asciz "\"tr_ms\":%.3f,"
+fmt_t_itms:         .asciz "\"iter_ms\":%.3f,"
+fmt_t_sims:         .asciz "\"sims\":%lld,"
+fmt_t_sps:          .asciz "\"sims_per_sec\":%.1f,"
+fmt_t_buf:          .asciz "\"buffer\":%d,"
+fmt_t_pl:           .asciz "\"policy_loss\":%.4f,"
+fmt_t_vl:           .asciz "\"value_loss\":%.4f}\n"
 
 # Output format strings (single-arg sequential printf for 100% safe Windows x64 varargs)
 fmt_j_head:         .asciz "{\"lang\":\"asm\",\"game\":\"%s\","
@@ -86,6 +97,7 @@ cfg_lr:             .long 0
 cfg_cpuct:          .long 0
 cfg_seed:           .quad 0
 cfg_json:           .long 0
+cfg_trace:          .long 0
 cfg_in_dim:         .long 0
 cfg_act_size:       .long 0
 cfg_temp_moves:     .long 0
@@ -112,6 +124,9 @@ stat_v_loss:        .long 0
 stat_wins:          .long 0
 stat_draws:         .long 0
 stat_losses:        .long 0
+iter_sims_cur:      .quad 0
+iter_sp_ms_cur:     .quad 0
+iter_tr_ms_cur:     .quad 0
 
 .section .text
 .globl main
@@ -189,6 +204,7 @@ main:
     movss   [rip + cfg_cpuct], xmm0
     mov     qword ptr [rip + cfg_seed], 42
     mov     dword ptr [rip + cfg_json], 0
+    mov     dword ptr [rip + cfg_trace], 0
 
     # --- Parse CLI args ---
     mov     ebx, 1                      # i = 1
@@ -356,8 +372,17 @@ main:
     lea     rdx, [rip + str_flag_json]
     call    strcmp
     test    eax, eax
-    jnz     .Larg_next
+    jnz     .Larg_chk_trace
     mov     dword ptr [rip + cfg_json], 1
+    jmp     .Larg_next
+
+.Larg_chk_trace:
+    mov     rcx, rsi
+    lea     rdx, [rip + str_flag_trace]
+    call    strcmp
+    test    eax, eax
+    jnz     .Larg_next
+    mov     dword ptr [rip + cfg_trace], 1
 
 .Larg_next:
     inc     ebx
@@ -432,6 +457,7 @@ main:
     # === 1. Self-Play ===
     call    now_ms
     movsd   [rsp + 232], xmm0           # t0
+    mov     qword ptr [rip + iter_sims_cur], 0
 
     mov     dword ptr [rsp + 260], 0    # g = 0
 .Lsp_game_loop:
@@ -467,6 +493,7 @@ main:
 
     movsxd  rax, dword ptr [rip + cfg_sims]
     add     [rip + stat_total_sims], rax
+    add     [rip + iter_sims_cur], rax
 
     # Record history[hlen]
     mov     eax, [rsp + 272]            # hlen
@@ -578,6 +605,7 @@ main:
 .Lsp_done:
     call    now_ms
     subsd   xmm0, [rsp + 232]
+    movsd   [rip + iter_sp_ms_cur], xmm0
     addsd   xmm0, [rip + stat_sp_ms]
     movsd   [rip + stat_sp_ms], xmm0
 
@@ -680,9 +708,60 @@ main:
 .Ltrain_done:
     call    now_ms
     subsd   xmm0, [rsp + 232]
+    movsd   [rip + iter_tr_ms_cur], xmm0
     addsd   xmm0, [rip + stat_tr_ms]
     movsd   [rip + stat_tr_ms], xmm0
 
+    cmp     dword ptr [rip + cfg_trace], 0
+    je      .Liter_next
+
+    lea     rcx, [rip + fmt_t_iter]
+    mov     edx, [rsp + 256]
+    inc     edx
+    call    printf
+
+    lea     rcx, [rip + fmt_t_sp]
+    movsd   xmm1, [rip + iter_sp_ms_cur]
+    call    print_double
+
+    lea     rcx, [rip + fmt_t_tr]
+    movsd   xmm1, [rip + iter_tr_ms_cur]
+    call    print_double
+
+    lea     rcx, [rip + fmt_t_itms]
+    movsd   xmm1, [rip + iter_sp_ms_cur]
+    addsd   xmm1, [rip + iter_tr_ms_cur]
+    call    print_double
+
+    lea     rcx, [rip + fmt_t_sims]
+    mov     rdx, [rip + iter_sims_cur]
+    call    printf
+
+    movsd   xmm2, [rip + iter_sp_ms_cur]
+    xorpd   xmm1, xmm1
+    ucomisd xmm2, [rip + const_zero_d]
+    jbe     .Ltrace_sps_print
+    mov     rax, [rip + iter_sims_cur]
+    cvtsi2sd xmm1, rax
+    mulsd   xmm1, [rip + const_1000_d]
+    divsd   xmm1, xmm2
+.Ltrace_sps_print:
+    lea     rcx, [rip + fmt_t_sps]
+    call    print_double
+
+    lea     rcx, [rip + fmt_t_buf]
+    mov     edx, [rip + buf_len]
+    call    printf
+
+    lea     rcx, [rip + fmt_t_pl]
+    cvtss2sd xmm1, [rip + stat_p_loss]
+    call    print_double
+
+    lea     rcx, [rip + fmt_t_vl]
+    cvtss2sd xmm1, [rip + stat_v_loss]
+    call    print_double
+
+.Liter_next:
     inc     dword ptr [rsp + 256]
     jmp     .Liter_loop
 

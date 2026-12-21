@@ -11,7 +11,7 @@ Experimentos básicos de la arquitectura **AlphaZero** implementados desde cero 
 
 ## Resultados Destacados
 
-Medidos en un **Intel Core 2 Duo T6670 @ 2.20 GHz (SSE4.1, sin AVX)** sobre carga estándar idéntica (semilla determinista `42`). Consulta el análisis completo y las gráficas en [docs/INFORME_BENCHMARK.md](docs/INFORME_BENCHMARK.md).
+Medidos en un **Intel Core 2 Duo T6670 @ 2.20 GHz (SSE4.1, sin AVX)** sobre carga estándar idéntica (semilla determinista `42`). Consulta el análisis completo y las gráficas en [docs/INFORME_BENCHMARK.md](docs/INFORME_BENCHMARK.md) o en su edición maquetada en PDF [docs/INFORME_BENCHMARK.pdf](docs/INFORME_BENCHMARK.pdf) (generada con `@imontene/mdrender`, tema `popular_science`).
 
 ### Tic-Tac-Toe (3×3) y Cuatro en Raya (6×7) — Carga Estándar
 
@@ -69,10 +69,12 @@ AlphaZeroBasic/
 ├── benchmarks/
 │   ├── run_benchmarks.py       # Suite automatizada de benchmarks y verificación
 │   ├── generate_charts.py      # Generador de gráficos SVG sin dependencias externas
+│   ├── generate_openers.py     # Generador de ilustraciones SVG de apertura por capítulo
 │   └── results.json            # Resultados crudos de todas las corridas
 └── docs/
-    ├── INFORME_BENCHMARK.md    # Informe técnico detallado en español
-    └── charts/                 # Gráficas SVG generadas
+    ├── INFORME_BENCHMARK.md    # Informe técnico en formato `popular_science` (mdrender)
+    ├── INFORME_BENCHMARK.pdf   # Edición PDF generada con `@imontene/mdrender`
+    └── charts/                 # Gráficas y portadas de capítulo en SVG
 ```
 
 ---
@@ -108,8 +110,10 @@ powershell -ExecutionPolicy Bypass -File asm/build.ps1
 .\asm\build\alphazero_asm.exe --game c4 --iters 8 --games 15 --sims 60 --eval-games 20 --eval-sims 40
 ```
 
-### Ejecutar toda la comparativa de benchmarks
+### Ejecutar toda la comparativa de benchmarks y generar el PDF
 ```powershell
 python benchmarks/run_benchmarks.py
 python benchmarks/generate_charts.py
+python benchmarks/generate_openers.py
+mdrender docs/INFORME_BENCHMARK.md --theme popular_science -o docs/INFORME_BENCHMARK.pdf
 ```

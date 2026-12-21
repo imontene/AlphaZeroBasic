@@ -1,0 +1,1008 @@
+{
+  "config": {
+    "ttt": {
+      "iters": 8,
+      "games": 8,
+      "sims": 25,
+      "epochs": 5,
+      "batch": 32,
+      "seed": 42
+    },
+    "c4": {
+      "iters": 6,
+      "games": 4,
+      "sims": 20,
+      "epochs": 4,
+      "batch": 32,
+      "seed": 42
+    }
+  },
+  "ttt": [
+    {
+      "label": "python-pure",
+      "iters": [
+        {
+          "iter": 1,
+          "sp_ms": 1218.634,
+          "tr_ms": 614.64,
+          "iter_ms": 1833.273,
+          "sims_per_sec": 964.2,
+          "sims": 1175,
+          "buffer": 47,
+          "policy_loss": 2.2098,
+          "value_loss": 0.8559
+        },
+        {
+          "iter": 2,
+          "sp_ms": 1120.837,
+          "tr_ms": 1401.505,
+          "iter_ms": 2522.342,
+          "sims_per_sec": 1048.3,
+          "sims": 1175,
+          "buffer": 94,
+          "policy_loss": 2.1339,
+          "value_loss": 0.5679
+        },
+        {
+          "iter": 3,
+          "sp_ms": 1586.583,
+          "tr_ms": 2458.142,
+          "iter_ms": 4044.725,
+          "sims_per_sec": 929.7,
+          "sims": 1475,
+          "buffer": 153,
+          "policy_loss": 1.9957,
+          "value_loss": 0.3527
+        },
+        {
+          "iter": 4,
+          "sp_ms": 3409.726,
+          "tr_ms": 3707.334,
+          "iter_ms": 7117.06,
+          "sims_per_sec": 381.3,
+          "sims": 1300,
+          "buffer": 205,
+          "policy_loss": 1.8443,
+          "value_loss": 0.3623
+        },
+        {
+          "iter": 5,
+          "sp_ms": 1153.61,
+          "tr_ms": 4440.8,
+          "iter_ms": 5594.41,
+          "sims_per_sec": 953.5,
+          "sims": 1100,
+          "buffer": 249,
+          "policy_loss": 1.7252,
+          "value_loss": 0.342
+        },
+        {
+          "iter": 6,
+          "sp_ms": 995.701,
+          "tr_ms": 4969.365,
+          "iter_ms": 5965.067,
+          "sims_per_sec": 1255.4,
+          "sims": 1250,
+          "buffer": 299,
+          "policy_loss": 1.5998,
+          "value_loss": 0.3029
+        },
+        {
+          "iter": 7,
+          "sp_ms": 1224.586,
+          "tr_ms": 6114.336,
+          "iter_ms": 7338.923,
+          "sims_per_sec": 959.5,
+          "sims": 1175,
+          "buffer": 346,
+          "policy_loss": 1.5057,
+          "value_loss": 0.2981
+        },
+        {
+          "iter": 8,
+          "sp_ms": 815.545,
+          "tr_ms": 6923.125,
+          "iter_ms": 7738.669,
+          "sims_per_sec": 1471.4,
+          "sims": 1200,
+          "buffer": 394,
+          "policy_loss": 1.4426,
+          "value_loss": 0.3292
+        }
+      ]
+    },
+    {
+      "label": "python-numpy",
+      "iters": [
+        {
+          "iter": 1,
+          "sp_ms": 288.485,
+          "tr_ms": 15.69,
+          "iter_ms": 303.043,
+          "sims_per_sec": 4073.0,
+          "sims": 1175,
+          "buffer": 47,
+          "policy_loss": 2.2098,
+          "value_loss": 0.8559
+        },
+        {
+          "iter": 2,
+          "sp_ms": 264.212,
+          "tr_ms": 29.233,
+          "iter_ms": 287.403,
+          "sims_per_sec": 4447.2,
+          "sims": 1175,
+          "buffer": 94,
+          "policy_loss": 2.1339,
+          "value_loss": 0.5679
+        },
+        {
+          "iter": 3,
+          "sp_ms": 307.171,
+          "tr_ms": 49.395,
+          "iter_ms": 356.566,
+          "sims_per_sec": 4801.9,
+          "sims": 1475,
+          "buffer": 153,
+          "policy_loss": 1.9957,
+          "value_loss": 0.3527
+        },
+        {
+          "iter": 4,
+          "sp_ms": 283.38,
+          "tr_ms": 100.688,
+          "iter_ms": 384.068,
+          "sims_per_sec": 4587.5,
+          "sims": 1300,
+          "buffer": 205,
+          "policy_loss": 1.8443,
+          "value_loss": 0.3623
+        },
+        {
+          "iter": 5,
+          "sp_ms": 273.965,
+          "tr_ms": 101.033,
+          "iter_ms": 340.497,
+          "sims_per_sec": 4015.1,
+          "sims": 1100,
+          "buffer": 249,
+          "policy_loss": 1.7252,
+          "value_loss": 0.342
+        },
+        {
+          "iter": 6,
+          "sp_ms": 325.423,
+          "tr_ms": 120.677,
+          "iter_ms": 449.195,
+          "sims_per_sec": 3841.2,
+          "sims": 1250,
+          "buffer": 299,
+          "policy_loss": 1.5998,
+          "value_loss": 0.3029
+        },
+        {
+          "iter": 7,
+          "sp_ms": 272.081,
+          "tr_ms": 123.033,
+          "iter_ms": 414.131,
+          "sims_per_sec": 4318.6,
+          "sims": 1175,
+          "buffer": 346,
+          "policy_loss": 1.5057,
+          "value_loss": 0.2981
+        },
+        {
+          "iter": 8,
+          "sp_ms": 345.42,
+          "tr_ms": 115.555,
+          "iter_ms": 465.194,
+          "sims_per_sec": 3474.0,
+          "sims": 1200,
+          "buffer": 394,
+          "policy_loss": 1.4426,
+          "value_loss": 0.3292
+        }
+      ]
+    },
+    {
+      "label": "rust",
+      "iters": [
+        {
+          "iter": 1,
+          "sp_ms": 9.452,
+          "tr_ms": 3.667,
+          "iter_ms": 13.317,
+          "sims_per_sec": 124313.6,
+          "sims": 1175,
+          "buffer": 47,
+          "policy_loss": 2.2098,
+          "value_loss": 0.8559
+        },
+        {
+          "iter": 2,
+          "sp_ms": 8.919,
+          "tr_ms": 8.802,
+          "iter_ms": 17.337,
+          "sims_per_sec": 131735.3,
+          "sims": 1175,
+          "buffer": 94,
+          "policy_loss": 2.1339,
+          "value_loss": 0.5679
+        },
+        {
+          "iter": 3,
+          "sp_ms": 10.407,
+          "tr_ms": 13.569,
+          "iter_ms": 23.798,
+          "sims_per_sec": 141735.6,
+          "sims": 1475,
+          "buffer": 153,
+          "policy_loss": 1.9957,
+          "value_loss": 0.3527
+        },
+        {
+          "iter": 4,
+          "sp_ms": 9.01,
+          "tr_ms": 17.729,
+          "iter_ms": 29.706,
+          "sims_per_sec": 144276.1,
+          "sims": 1300,
+          "buffer": 205,
+          "policy_loss": 1.8443,
+          "value_loss": 0.3623
+        },
+        {
+          "iter": 5,
+          "sp_ms": 8.197,
+          "tr_ms": 21.15,
+          "iter_ms": 29.808,
+          "sims_per_sec": 134192.2,
+          "sims": 1100,
+          "buffer": 249,
+          "policy_loss": 1.7252,
+          "value_loss": 0.342
+        },
+        {
+          "iter": 6,
+          "sp_ms": 8.736,
+          "tr_ms": 26.436,
+          "iter_ms": 35.471,
+          "sims_per_sec": 143087.7,
+          "sims": 1250,
+          "buffer": 299,
+          "policy_loss": 1.5998,
+          "value_loss": 0.3029
+        },
+        {
+          "iter": 7,
+          "sp_ms": 8.209,
+          "tr_ms": 29.332,
+          "iter_ms": 37.352,
+          "sims_per_sec": 143144.3,
+          "sims": 1175,
+          "buffer": 346,
+          "policy_loss": 1.5057,
+          "value_loss": 0.2981
+        },
+        {
+          "iter": 8,
+          "sp_ms": 7.941,
+          "tr_ms": 35.061,
+          "iter_ms": 43.64,
+          "sims_per_sec": 151112.6,
+          "sims": 1200,
+          "buffer": 394,
+          "policy_loss": 1.4426,
+          "value_loss": 0.3292
+        }
+      ]
+    },
+    {
+      "label": "cpp",
+      "iters": [
+        {
+          "iter": 1,
+          "sp_ms": 8.643,
+          "tr_ms": 3.15,
+          "iter_ms": 12.055,
+          "sims_per_sec": 135941.9,
+          "sims": 1175,
+          "buffer": 47,
+          "policy_loss": 2.2098,
+          "value_loss": 0.8559
+        },
+        {
+          "iter": 2,
+          "sp_ms": 8.759,
+          "tr_ms": 6.517,
+          "iter_ms": 16.194,
+          "sims_per_sec": 134152.3,
+          "sims": 1175,
+          "buffer": 94,
+          "policy_loss": 2.1339,
+          "value_loss": 0.5679
+        },
+        {
+          "iter": 3,
+          "sp_ms": 9.502,
+          "tr_ms": 10.264,
+          "iter_ms": 20.216,
+          "sims_per_sec": 155223.9,
+          "sims": 1475,
+          "buffer": 153,
+          "policy_loss": 1.9957,
+          "value_loss": 0.3527
+        },
+        {
+          "iter": 4,
+          "sp_ms": 8.165,
+          "tr_ms": 14.324,
+          "iter_ms": 24.198,
+          "sims_per_sec": 159210.3,
+          "sims": 1300,
+          "buffer": 205,
+          "policy_loss": 1.8443,
+          "value_loss": 0.3623
+        },
+        {
+          "iter": 5,
+          "sp_ms": 7.205,
+          "tr_ms": 16.811,
+          "iter_ms": 24.062,
+          "sims_per_sec": 152673.9,
+          "sims": 1100,
+          "buffer": 249,
+          "policy_loss": 1.7252,
+          "value_loss": 0.342
+        },
+        {
+          "iter": 6,
+          "sp_ms": 7.884,
+          "tr_ms": 20.436,
+          "iter_ms": 28.292,
+          "sims_per_sec": 158546.9,
+          "sims": 1250,
+          "buffer": 299,
+          "policy_loss": 1.5998,
+          "value_loss": 0.3029
+        },
+        {
+          "iter": 7,
+          "sp_ms": 7.288,
+          "tr_ms": 24.602,
+          "iter_ms": 31.628,
+          "sims_per_sec": 161217.3,
+          "sims": 1175,
+          "buffer": 346,
+          "policy_loss": 1.5057,
+          "value_loss": 0.2981
+        },
+        {
+          "iter": 8,
+          "sp_ms": 6.899,
+          "tr_ms": 27.286,
+          "iter_ms": 34.459,
+          "sims_per_sec": 173930.7,
+          "sims": 1200,
+          "buffer": 394,
+          "policy_loss": 1.4426,
+          "value_loss": 0.3292
+        }
+      ]
+    },
+    {
+      "label": "cpp-fastmath",
+      "iters": [
+        {
+          "iter": 1,
+          "sp_ms": 5.299,
+          "tr_ms": 2.126,
+          "iter_ms": 8.923,
+          "sims_per_sec": 221727.4,
+          "sims": 1175,
+          "buffer": 47,
+          "policy_loss": 2.2098,
+          "value_loss": 0.8559
+        },
+        {
+          "iter": 2,
+          "sp_ms": 4.829,
+          "tr_ms": 8.937,
+          "iter_ms": 15.86,
+          "sims_per_sec": 243341.8,
+          "sims": 1175,
+          "buffer": 94,
+          "policy_loss": 2.1339,
+          "value_loss": 0.5679
+        },
+        {
+          "iter": 3,
+          "sp_ms": 6.177,
+          "tr_ms": 32.331,
+          "iter_ms": 37.489,
+          "sims_per_sec": 238769.7,
+          "sims": 1475,
+          "buffer": 153,
+          "policy_loss": 1.9957,
+          "value_loss": 0.3527
+        },
+        {
+          "iter": 4,
+          "sp_ms": 4.524,
+          "tr_ms": 17.691,
+          "iter_ms": 29.198,
+          "sims_per_sec": 287362.7,
+          "sims": 1300,
+          "buffer": 205,
+          "policy_loss": 1.8443,
+          "value_loss": 0.3623
+        },
+        {
+          "iter": 5,
+          "sp_ms": 5.704,
+          "tr_ms": 18.254,
+          "iter_ms": 31.888,
+          "sims_per_sec": 192847.1,
+          "sims": 1100,
+          "buffer": 249,
+          "policy_loss": 1.7252,
+          "value_loss": 0.342
+        },
+        {
+          "iter": 6,
+          "sp_ms": 3.606,
+          "tr_ms": 36.62,
+          "iter_ms": 63.245,
+          "sims_per_sec": 346596.4,
+          "sims": 1250,
+          "buffer": 299,
+          "policy_loss": 1.5998,
+          "value_loss": 0.3029
+        },
+        {
+          "iter": 7,
+          "sp_ms": 4.168,
+          "tr_ms": 42.995,
+          "iter_ms": 47.459,
+          "sims_per_sec": 281909.8,
+          "sims": 1175,
+          "buffer": 346,
+          "policy_loss": 1.5057,
+          "value_loss": 0.2981
+        },
+        {
+          "iter": 8,
+          "sp_ms": 4.28,
+          "tr_ms": 34.723,
+          "iter_ms": 73.378,
+          "sims_per_sec": 280386.9,
+          "sims": 1200,
+          "buffer": 394,
+          "policy_loss": 1.4426,
+          "value_loss": 0.3292
+        }
+      ]
+    },
+    {
+      "label": "asm",
+      "iters": [
+        {
+          "iter": 1,
+          "sp_ms": 4.913,
+          "tr_ms": 2.97,
+          "iter_ms": 7.8,
+          "sims_per_sec": 239166.3,
+          "sims": 1175,
+          "buffer": 47,
+          "policy_loss": 2.2098,
+          "value_loss": 0.8559
+        },
+        {
+          "iter": 2,
+          "sp_ms": 4.308,
+          "tr_ms": 6.005,
+          "iter_ms": 11.165,
+          "sims_per_sec": 272748.4,
+          "sims": 1175,
+          "buffer": 94,
+          "policy_loss": 2.1339,
+          "value_loss": 0.5679
+        },
+        {
+          "iter": 3,
+          "sp_ms": 4.893,
+          "tr_ms": 31.602,
+          "iter_ms": 36.401,
+          "sims_per_sec": 301426.4,
+          "sims": 1475,
+          "buffer": 153,
+          "policy_loss": 1.9957,
+          "value_loss": 0.3527
+        },
+        {
+          "iter": 4,
+          "sp_ms": 4.475,
+          "tr_ms": 14.462,
+          "iter_ms": 19.052,
+          "sims_per_sec": 290535.3,
+          "sims": 1300,
+          "buffer": 205,
+          "policy_loss": 1.8443,
+          "value_loss": 0.3623
+        },
+        {
+          "iter": 5,
+          "sp_ms": 3.988,
+          "tr_ms": 18.312,
+          "iter_ms": 22.581,
+          "sims_per_sec": 275813.7,
+          "sims": 1100,
+          "buffer": 249,
+          "policy_loss": 1.7252,
+          "value_loss": 0.342
+        },
+        {
+          "iter": 6,
+          "sp_ms": 4.232,
+          "tr_ms": 22.269,
+          "iter_ms": 30.507,
+          "sims_per_sec": 295389.6,
+          "sims": 1250,
+          "buffer": 299,
+          "policy_loss": 1.5998,
+          "value_loss": 0.3029
+        },
+        {
+          "iter": 7,
+          "sp_ms": 3.923,
+          "tr_ms": 25.535,
+          "iter_ms": 29.475,
+          "sims_per_sec": 299485.1,
+          "sims": 1175,
+          "buffer": 346,
+          "policy_loss": 1.5057,
+          "value_loss": 0.2981
+        },
+        {
+          "iter": 8,
+          "sp_ms": 3.859,
+          "tr_ms": 33.311,
+          "iter_ms": 37.335,
+          "sims_per_sec": 311001.7,
+          "sims": 1200,
+          "buffer": 394,
+          "policy_loss": 1.4426,
+          "value_loss": 0.3292
+        }
+      ]
+    }
+  ],
+  "c4": [
+    {
+      "label": "python-pure",
+      "iters": [
+        {
+          "iter": 1,
+          "sp_ms": 2332.306,
+          "tr_ms": 1049.464,
+          "iter_ms": 3381.77,
+          "sims_per_sec": 574.5,
+          "sims": 1340,
+          "buffer": 67,
+          "policy_loss": 1.9006,
+          "value_loss": 0.656
+        },
+        {
+          "iter": 2,
+          "sp_ms": 1875.294,
+          "tr_ms": 1676.764,
+          "iter_ms": 3552.057,
+          "sims_per_sec": 682.6,
+          "sims": 1280,
+          "buffer": 131,
+          "policy_loss": 1.8865,
+          "value_loss": 0.3092
+        },
+        {
+          "iter": 3,
+          "sp_ms": 2858.388,
+          "tr_ms": 3705.698,
+          "iter_ms": 6564.086,
+          "sims_per_sec": 699.7,
+          "sims": 2000,
+          "buffer": 231,
+          "policy_loss": 1.8619,
+          "value_loss": 0.5644
+        },
+        {
+          "iter": 4,
+          "sp_ms": 4036.504,
+          "tr_ms": 4772.961,
+          "iter_ms": 8809.465,
+          "sims_per_sec": 267.6,
+          "sims": 1080,
+          "buffer": 285,
+          "policy_loss": 1.8472,
+          "value_loss": 0.4692
+        },
+        {
+          "iter": 5,
+          "sp_ms": 2603.976,
+          "tr_ms": 5808.439,
+          "iter_ms": 8412.415,
+          "sims_per_sec": 576.0,
+          "sims": 1500,
+          "buffer": 360,
+          "policy_loss": 1.8356,
+          "value_loss": 0.3299
+        },
+        {
+          "iter": 6,
+          "sp_ms": 3290.339,
+          "tr_ms": 7409.736,
+          "iter_ms": 10700.075,
+          "sims_per_sec": 528.8,
+          "sims": 1740,
+          "buffer": 447,
+          "policy_loss": 1.82,
+          "value_loss": 0.3538
+        }
+      ]
+    },
+    {
+      "label": "python-numpy",
+      "iters": [
+        {
+          "iter": 1,
+          "sp_ms": 548.921,
+          "tr_ms": 48.094,
+          "iter_ms": 618.375,
+          "sims_per_sec": 2441.2,
+          "sims": 1340,
+          "buffer": 67,
+          "policy_loss": 1.9006,
+          "value_loss": 0.656
+        },
+        {
+          "iter": 2,
+          "sp_ms": 513.945,
+          "tr_ms": 55.753,
+          "iter_ms": 569.428,
+          "sims_per_sec": 2490.5,
+          "sims": 1280,
+          "buffer": 131,
+          "policy_loss": 1.8865,
+          "value_loss": 0.3092
+        },
+        {
+          "iter": 3,
+          "sp_ms": 850.799,
+          "tr_ms": 139.226,
+          "iter_ms": 974.523,
+          "sims_per_sec": 2350.7,
+          "sims": 2000,
+          "buffer": 231,
+          "policy_loss": 1.8619,
+          "value_loss": 0.5644
+        },
+        {
+          "iter": 4,
+          "sp_ms": 402.475,
+          "tr_ms": 109.529,
+          "iter_ms": 570.854,
+          "sims_per_sec": 2683.4,
+          "sims": 1080,
+          "buffer": 285,
+          "policy_loss": 1.8472,
+          "value_loss": 0.4692
+        },
+        {
+          "iter": 5,
+          "sp_ms": 634.128,
+          "tr_ms": 229.952,
+          "iter_ms": 864.08,
+          "sims_per_sec": 2365.5,
+          "sims": 1500,
+          "buffer": 360,
+          "policy_loss": 1.8356,
+          "value_loss": 0.3299
+        },
+        {
+          "iter": 6,
+          "sp_ms": 632.31,
+          "tr_ms": 150.783,
+          "iter_ms": 773.266,
+          "sims_per_sec": 2751.8,
+          "sims": 1740,
+          "buffer": 447,
+          "policy_loss": 1.82,
+          "value_loss": 0.3538
+        }
+      ]
+    },
+    {
+      "label": "rust",
+      "iters": [
+        {
+          "iter": 1,
+          "sp_ms": 19.559,
+          "tr_ms": 8.168,
+          "iter_ms": 29.016,
+          "sims_per_sec": 68510.7,
+          "sims": 1340,
+          "buffer": 67,
+          "policy_loss": 1.9006,
+          "value_loss": 0.656
+        },
+        {
+          "iter": 2,
+          "sp_ms": 19.507,
+          "tr_ms": 12.496,
+          "iter_ms": 32.413,
+          "sims_per_sec": 65616.1,
+          "sims": 1280,
+          "buffer": 131,
+          "policy_loss": 1.8865,
+          "value_loss": 0.3092
+        },
+        {
+          "iter": 3,
+          "sp_ms": 29.097,
+          "tr_ms": 21.897,
+          "iter_ms": 50.904,
+          "sims_per_sec": 68735.6,
+          "sims": 2000,
+          "buffer": 231,
+          "policy_loss": 1.8619,
+          "value_loss": 0.5644
+        },
+        {
+          "iter": 4,
+          "sp_ms": 14.717,
+          "tr_ms": 26.584,
+          "iter_ms": 40.888,
+          "sims_per_sec": 73382.0,
+          "sims": 1080,
+          "buffer": 285,
+          "policy_loss": 1.8472,
+          "value_loss": 0.4692
+        },
+        {
+          "iter": 5,
+          "sp_ms": 21.349,
+          "tr_ms": 33.239,
+          "iter_ms": 55.869,
+          "sims_per_sec": 70262.2,
+          "sims": 1500,
+          "buffer": 360,
+          "policy_loss": 1.8356,
+          "value_loss": 0.3299
+        },
+        {
+          "iter": 6,
+          "sp_ms": 25.582,
+          "tr_ms": 41.665,
+          "iter_ms": 68.294,
+          "sims_per_sec": 68015.5,
+          "sims": 1740,
+          "buffer": 447,
+          "policy_loss": 1.82,
+          "value_loss": 0.3538
+        }
+      ]
+    },
+    {
+      "label": "cpp",
+      "iters": [
+        {
+          "iter": 1,
+          "sp_ms": 19.63,
+          "tr_ms": 5.11,
+          "iter_ms": 24.936,
+          "sims_per_sec": 68262.9,
+          "sims": 1340,
+          "buffer": 67,
+          "policy_loss": 1.9006,
+          "value_loss": 0.656
+        },
+        {
+          "iter": 2,
+          "sp_ms": 18.446,
+          "tr_ms": 11.046,
+          "iter_ms": 29.352,
+          "sims_per_sec": 69391.0,
+          "sims": 1280,
+          "buffer": 131,
+          "policy_loss": 1.8865,
+          "value_loss": 0.3092
+        },
+        {
+          "iter": 3,
+          "sp_ms": 27.226,
+          "tr_ms": 18.104,
+          "iter_ms": 45.416,
+          "sims_per_sec": 73458.7,
+          "sims": 2000,
+          "buffer": 231,
+          "policy_loss": 1.8619,
+          "value_loss": 0.5644
+        },
+        {
+          "iter": 4,
+          "sp_ms": 13.637,
+          "tr_ms": 22.901,
+          "iter_ms": 36.838,
+          "sims_per_sec": 79195.7,
+          "sims": 1080,
+          "buffer": 285,
+          "policy_loss": 1.8472,
+          "value_loss": 0.4692
+        },
+        {
+          "iter": 5,
+          "sp_ms": 20.247,
+          "tr_ms": 28.047,
+          "iter_ms": 48.294,
+          "sims_per_sec": 74085.0,
+          "sims": 1500,
+          "buffer": 360,
+          "policy_loss": 1.8356,
+          "value_loss": 0.3299
+        },
+        {
+          "iter": 6,
+          "sp_ms": 23.663,
+          "tr_ms": 35.114,
+          "iter_ms": 58.601,
+          "sims_per_sec": 73532.5,
+          "sims": 1740,
+          "buffer": 447,
+          "policy_loss": 1.82,
+          "value_loss": 0.3538
+        }
+      ]
+    },
+    {
+      "label": "cpp-fastmath",
+      "iters": [
+        {
+          "iter": 1,
+          "sp_ms": 8.276,
+          "tr_ms": 3.227,
+          "iter_ms": 11.909,
+          "sims_per_sec": 161919.8,
+          "sims": 1340,
+          "buffer": 67,
+          "policy_loss": 1.9006,
+          "value_loss": 0.656
+        },
+        {
+          "iter": 2,
+          "sp_ms": 7.922,
+          "tr_ms": 8.401,
+          "iter_ms": 16.593,
+          "sims_per_sec": 161571.3,
+          "sims": 1280,
+          "buffer": 131,
+          "policy_loss": 1.8865,
+          "value_loss": 0.3092
+        },
+        {
+          "iter": 3,
+          "sp_ms": 13.002,
+          "tr_ms": 12.049,
+          "iter_ms": 25.878,
+          "sims_per_sec": 153826.0,
+          "sims": 2000,
+          "buffer": 231,
+          "policy_loss": 1.8619,
+          "value_loss": 0.5644
+        },
+        {
+          "iter": 4,
+          "sp_ms": 6.729,
+          "tr_ms": 14.447,
+          "iter_ms": 22.273,
+          "sims_per_sec": 160489.8,
+          "sims": 1080,
+          "buffer": 285,
+          "policy_loss": 1.8472,
+          "value_loss": 0.4692
+        },
+        {
+          "iter": 5,
+          "sp_ms": 9.716,
+          "tr_ms": 18.609,
+          "iter_ms": 28.767,
+          "sims_per_sec": 154384.5,
+          "sims": 1500,
+          "buffer": 360,
+          "policy_loss": 1.8356,
+          "value_loss": 0.3299
+        },
+        {
+          "iter": 6,
+          "sp_ms": 10.738,
+          "tr_ms": 23.547,
+          "iter_ms": 35.844,
+          "sims_per_sec": 162048.9,
+          "sims": 1740,
+          "buffer": 447,
+          "policy_loss": 1.82,
+          "value_loss": 0.3538
+        }
+      ]
+    },
+    {
+      "label": "asm",
+      "iters": [
+        {
+          "iter": 1,
+          "sp_ms": 9.769,
+          "tr_ms": 4.321,
+          "iter_ms": 14.289,
+          "sims_per_sec": 137165.8,
+          "sims": 1340,
+          "buffer": 67,
+          "policy_loss": 1.9006,
+          "value_loss": 0.656
+        },
+        {
+          "iter": 2,
+          "sp_ms": 9.441,
+          "tr_ms": 9.187,
+          "iter_ms": 18.511,
+          "sims_per_sec": 135581.7,
+          "sims": 1280,
+          "buffer": 131,
+          "policy_loss": 1.8865,
+          "value_loss": 0.3092
+        },
+        {
+          "iter": 3,
+          "sp_ms": 14.753,
+          "tr_ms": 15.893,
+          "iter_ms": 31.588,
+          "sims_per_sec": 135566.6,
+          "sims": 2000,
+          "buffer": 231,
+          "policy_loss": 1.8619,
+          "value_loss": 0.5644
+        },
+        {
+          "iter": 4,
+          "sp_ms": 6.832,
+          "tr_ms": 18.697,
+          "iter_ms": 25.551,
+          "sims_per_sec": 158091.2,
+          "sims": 1080,
+          "buffer": 285,
+          "policy_loss": 1.8472,
+          "value_loss": 0.4692
+        },
+        {
+          "iter": 5,
+          "sp_ms": 10.69,
+          "tr_ms": 23.605,
+          "iter_ms": 33.915,
+          "sims_per_sec": 140315.4,
+          "sims": 1500,
+          "buffer": 360,
+          "policy_loss": 1.8356,
+          "value_loss": 0.3299
+        },
+        {
+          "iter": 6,
+          "sp_ms": 12.665,
+          "tr_ms": 28.893,
+          "iter_ms": 41.808,
+          "sims_per_sec": 137383.2,
+          "sims": 1740,
+          "buffer": 447,
+          "policy_loss": 1.82,
+          "value_loss": 0.3538
+        }
+      ]
+    }
+  ]
+}

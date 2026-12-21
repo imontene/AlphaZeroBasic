@@ -753,6 +753,7 @@ def run_experiment(args) -> dict:
     for it in range(args.iters):
         # 1. Self-Play
         t0 = time.perf_counter()
+        iter_sims = 0
         for _ in range(args.games):
             state = GameState(game_id)
             history: List[Tuple[List[float], List[float], int]] = []
@@ -760,6 +761,7 @@ def run_experiment(args) -> dict:
             while not state.terminal:
                 pi = mcts_search(state, net, rng, args.sims, args.cpuct, add_noise=True)
                 total_sims += args.sims
+                iter_sims += args.sims
                 history.append((state.encode(), pi, state.player))
                 legal = state.legal_mask()
                 action = select_action(pi, legal, move_idx < temp_moves, rng)
@@ -776,7 +778,8 @@ def run_experiment(args) -> dict:
                     replay_buffer[buf_pos] = sample
                     buf_pos = (buf_pos + 1) % MAX_BUFFER
                 total_samples += 1
-        selfplay_ms += (time.perf_counter() - t0) * 1000.0
+        iter_sp_ms = (time.perf_counter() - t0) * 1000.0
+        selfplay_ms += iter_sp_ms
 
         # 2. Training (Mini-batch SGD + Momentum)
         t1 = time.perf_counter()
@@ -800,7 +803,21 @@ def run_experiment(args) -> dict:
             if n_batches > 0:
                 final_p_loss = ep_p / n_batches
                 final_v_loss = ep_v / n_batches
-        train_ms += (time.perf_counter() - t1) * 1000.0
+        iter_tr_ms = (time.perf_counter() - t1) * 1000.0
+        train_ms += iter_tr_ms
+        if args.trace:
+            iter_sps = (iter_sims / (iter_sp_ms / 1000.0)) if iter_sp_ms > 0.0 else 0.0
+            print("TRACE " + json.dumps({
+                "iter": it + 1,
+                "sp_ms": round(iter_sp_ms, 3),
+                "tr_ms": round(iter_tr_ms, 3),
+                "iter_ms": round(iter_sp_ms + iter_tr_ms, 3),
+                "sims": iter_sims,
+                "sims_per_sec": round(iter_sps, 1),
+                "buffer": n_buf,
+                "policy_loss": round(final_p_loss, 4),
+                "value_loss": round(final_v_loss, 4),
+            }))
 
     # 3. Evaluation Arena vs Random Opponent
     t2 = time.perf_counter()
@@ -875,6 +892,7 @@ def main():
     parser.add_argument("--cpuct", type=float, default=1.5)
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--json", action="store_true")
+    parser.add_argument("--trace", action="store_true")
     args = parser.parse_args()
 
     res = run_experiment(args)

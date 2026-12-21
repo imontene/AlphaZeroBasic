@@ -711,6 +711,7 @@ int main(int argc, char** argv) {
     float cpuct = 1.5f;
     uint64_t seed = 42;
     bool json_out = false;
+    bool trace_out = false;
 
     for (int i = 1; i < argc; ++i) {
         std::string arg = argv[i];
@@ -727,6 +728,7 @@ int main(int argc, char** argv) {
         else if (arg == "--cpuct") cpuct = static_cast<float>(std::atof(next_str()));
         else if (arg == "--seed") seed = static_cast<uint64_t>(std::strtoull(next_str(), nullptr, 10));
         else if (arg == "--json") json_out = true;
+        else if (arg == "--trace") trace_out = true;
     }
 
     int game_id = (game == "ttt") ? 0 : 1;
@@ -757,6 +759,7 @@ int main(int argc, char** argv) {
     for (int it = 0; it < iters; ++it) {
         // 1. Self-Play
         double t0 = now_ms();
+        int64_t iter_sims = 0;
         for (int g = 0; g < games; ++g) {
             GameState state;
             state.reset(game_id);
@@ -767,6 +770,7 @@ int main(int argc, char** argv) {
                 float pi[MAX_ACTIONS] = {};
                 arena.search(state, *net, rng, sims, cpuct, true, pi);
                 total_sims += sims;
+                iter_sims += sims;
 
                 state.encode(history[hlen].enc);
                 std::memcpy(history[hlen].pi, pi, sizeof(pi));
@@ -793,7 +797,8 @@ int main(int argc, char** argv) {
                 ++total_samples;
             }
         }
-        selfplay_ms += now_ms() - t0;
+        double iter_sp_ms = now_ms() - t0;
+        selfplay_ms += iter_sp_ms;
 
         // 2. Training
         double t1 = now_ms();
@@ -818,7 +823,18 @@ int main(int argc, char** argv) {
                 final_v_loss = ep_v / static_cast<float>(n_batches);
             }
         }
-        train_ms += now_ms() - t1;
+        double iter_tr_ms = now_ms() - t1;
+        train_ms += iter_tr_ms;
+        if (trace_out) {
+            double iter_sps = iter_sp_ms > 0.0 ? (static_cast<double>(iter_sims) / (iter_sp_ms / 1000.0)) : 0.0;
+            std::printf(
+                "TRACE {\"iter\":%d,\"sp_ms\":%.3f,\"tr_ms\":%.3f,\"iter_ms\":%.3f,"
+                "\"sims\":%lld,\"sims_per_sec\":%.1f,\"buffer\":%d,"
+                "\"policy_loss\":%.4f,\"value_loss\":%.4f}\n",
+                it + 1, iter_sp_ms, iter_tr_ms, iter_sp_ms + iter_tr_ms,
+                static_cast<long long>(iter_sims), iter_sps, buf_len,
+                final_p_loss, final_v_loss);
+        }
     }
 
     // 3. Evaluation Arena vs Random Opponent

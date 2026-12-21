@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="445" viewBox="0 0 960 445">
+<defs>
+  <style>
+    .bg { fill: #0f172a; }
+    .card { fill: #1e293b; rx: 10; }
+    .title { font: 700 18.5px "Segoe UI", Arial, sans-serif; fill: #f8fafc; }
+    .sub { font: 400 12px "Segoe UI", Arial, sans-serif; fill: #94a3b8; }
+    .sec { font: 700 13.5px "Segoe UI", Arial, sans-serif; fill: #e2e8f0; }
+    .leg { font: 600 11.5px "Segoe UI", Arial, sans-serif; fill: #e2e8f0; }
+    .axis { font: 400 10.5px "Consolas", monospace; fill: #94a3b8; }
+    .axlbl { font: 600 11px "Segoe UI", Arial, sans-serif; fill: #cbd5e1; }
+    .note { font: 400 10.8px "Segoe UI", Arial, sans-serif; fill: #94a3b8; }
+    .grid { stroke: #334155; stroke-width: 1; stroke-dasharray: 3,3; }
+    .axline { stroke: #475569; stroke-width: 1.2; }
+  </style>
+</defs>
+<rect class="bg" width="960" height="445"/>
+<text x="28" y="32" class="title">Curva de Pérdida de Valor (MSE) por Iteración</text>
+<text x="28" y="50" class="sub">Error cuadrático medio entre la predicción v(s) y el resultado z · Todos los lenguajes en una sola gráfica</text>
+<line x1="28" y1="74" x2="50" y2="74" stroke="#ef4444" stroke-width="3.0"/>
+<circle cx="39.0" cy="74.0" r="4.0" fill="#ef4444" stroke="#0f172a" stroke-width="1"/>
+<text x="56" y="78" class="leg">Python (Puro)</text>
+<line x1="160" y1="74" x2="182" y2="74" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="6,3"/>
+<rect x="167.7" y="70.7" width="6.6" height="6.6" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<text x="188" y="78" class="leg">Python (NumPy)</text>
+<line x1="302" y1="74" x2="324" y2="74" stroke="#fb923c" stroke-width="3.4"/>
+<polygon points="313.0,69.4 317.6,74.0 313.0,78.6 308.4,74.0" fill="#fb923c" stroke="#0f172a" stroke-width="1"/>
+<text x="330" y="78" class="leg">Rust (--release)</text>
+<line x1="448" y1="74" x2="470" y2="74" stroke="#38bdf8" stroke-width="2.6" stroke-dasharray="7,3"/>
+<polygon points="459.0,69.5 463.2,77.5 454.8,77.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+<text x="476" y="78" class="leg">C++20 (-O3 IEEE)</text>
+<line x1="602" y1="74" x2="624" y2="74" stroke="#2dd4bf" stroke-width="2.2" stroke-dasharray="3,3"/>
+<circle cx="613.0" cy="74.0" r="4.2" fill="#0f172a" stroke="#2dd4bf" stroke-width="2"/>
+<text x="630" y="78" class="leg">C++20 (-ffast-math)</text>
+<line x1="774" y1="74" x2="796" y2="74" stroke="#c084fc" stroke-width="2.0" stroke-dasharray="2,2"/>
+<g stroke="#c084fc" stroke-width="2.1" stroke-linecap="round"><line x1="781.5" y1="70.5" x2="788.5" y2="77.5"/><line x1="788.5" y1="70.5" x2="781.5" y2="77.5"/></g>
+<text x="802" y="78" class="leg">x86-64 ASM (SSE2)</text>
+<rect x="24" y="92" width="444" height="316" class="card"/>
+<text x="40" y="116" class="sec">Tic-Tac-Toe (3×3 · 8 iteraciones)</text>
+<line x1="86" y1="366.0" x2="448" y2="366.0" class="grid"/>
+<text x="78" y="369.5" text-anchor="end" class="axis">0.20</text>
+<line x1="86" y1="307.5" x2="448" y2="307.5" class="grid"/>
+<text x="78" y="311.0" text-anchor="end" class="axis">0.40</text>
+<line x1="86" y1="249.0" x2="448" y2="249.0" class="grid"/>
+<text x="78" y="252.5" text-anchor="end" class="axis">0.60</text>
+<line x1="86" y1="190.5" x2="448" y2="190.5" class="grid"/>
+<text x="78" y="194.0" text-anchor="end" class="axis">0.80</text>
+<line x1="86" y1="132.0" x2="448" y2="132.0" class="grid"/>
+<text x="78" y="135.5" text-anchor="end" class="axis">1.00</text>
+<line x1="86.0" y1="132" x2="86.0" y2="366" class="grid"/>
+<text x="86.0" y="382" text-anchor="middle" class="axis">1</text>
+<line x1="137.7" y1="132" x2="137.7" y2="366" class="grid"/>
+<text x="137.7" y="382" text-anchor="middle" class="axis">2</text>
+<line x1="189.4" y1="132" x2="189.4" y2="366" class="grid"/>
+<text x="189.4" y="382" text-anchor="middle" class="axis">3</text>
+<line x1="241.1" y1="132" x2="241.1" y2="366" class="grid"/>
+<text x="241.1" y="382" text-anchor="middle" class="axis">4</text>
+<line x1="292.9" y1="132" x2="292.9" y2="366" class="grid"/>
+<text x="292.9" y="382" text-anchor="middle" class="axis">5</text>
+<line x1="344.6" y1="132" x2="344.6" y2="366" class="grid"/>
+<text x="344.6" y="382" text-anchor="middle" class="axis">6</text>
+<line x1="396.3" y1="132" x2="396.3" y2="366" class="grid"/>
+<text x="396.3" y="382" text-anchor="middle" class="axis">7</text>
+<line x1="448.0" y1="132" x2="448.0" y2="366" class="grid"/>
+<text x="448.0" y="382" text-anchor="middle" class="axis">8</text>
+<line x1="86" y1="132" x2="86" y2="366" class="axline"/>
+<line x1="86" y1="366" x2="448" y2="366" class="axline"/>
+<text x="267.0" y="399" text-anchor="middle" class="axlbl">Iteración de entrenamiento</text>
+<text x="40" y="249.0" text-anchor="middle" transform="rotate(-90 40 249.0)" class="axlbl">Pérdida de valor (MSE)</text>
+<polyline fill="none" stroke="#ef4444" stroke-width="3.0" stroke-linejoin="round" stroke-linecap="round" points="86.0,174.1 137.7,258.4 189.4,321.3 241.1,318.5 292.9,324.5 344.6,335.9 396.3,337.3 448.0,328.2"/>
+<circle cx="86.0" cy="174.1" r="4.0" fill="#ef4444" stroke="#0f172a" stroke-width="1"/>
+<circle cx="137.7" cy="258.4" r="4.0" fill="#ef4444" stroke="#0f172a" stroke-width="1"/>
+<circle cx="189.4" cy="321.3" r="4.0" fill="#ef4444" stroke="#0f172a" stroke-width="1"/>
+<circle cx="241.1" cy="318.5" r="4.0" fill="#ef4444" stroke="#0f172a" stroke-width="1"/>
+<circle cx="292.9" cy="324.5" r="4.0" fill="#ef4444" stroke="#0f172a" stroke-width="1"/>
+<circle cx="344.6" cy="335.9" r="4.0" fill="#ef4444" stroke="#0f172a" stroke-width="1"/>
+<circle cx="396.3" cy="337.3" r="4.0" fill="#ef4444" stroke="#0f172a" stroke-width="1"/>
+<circle cx="448.0" cy="328.2" r="4.0" fill="#ef4444" stroke="#0f172a" stroke-width="1"/>
+<polyline fill="none" stroke="#f59e0b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6,3" points="86.0,174.1 137.7,258.4 189.4,321.3 241.1,318.5 292.9,324.5 344.6,335.9 396.3,337.3 448.0,328.2"/>
+<rect x="82.7" y="170.8" width="6.6" height="6.6" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<rect x="134.4" y="255.1" width="6.6" height="6.6" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<rect x="186.1" y="318.0" width="6.6" height="6.6" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<rect x="237.8" y="315.2" width="6.6" height="6.6" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<rect x="289.6" y="321.2" width="6.6" height="6.6" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<rect x="341.3" y="332.6" width="6.6" height="6.6" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<rect x="393.0" y="334.0" width="6.6" height="6.6" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<rect x="444.7" y="324.9" width="6.6" height="6.6" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<polyline fill="none" stroke="#fb923c" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" points="86.0,174.1 137.7,258.4 189.4,321.3 241.1,318.5 292.9,324.5 344.6,335.9 396.3,337.3 448.0,328.2"/>
+<polygon points="86.0,169.5 90.6,174.1 86.0,178.7 81.4,174.1" fill="#fb923c" stroke="#0f172a" stroke-width="1"/>
+<polygon points="137.7,253.8 142.3,258.4 137.7,263.0 133.1,258.4" fill="#fb923c" stroke="#0f172a" stroke-width="1"/>
+<polygon points="189.4,316.7 194.0,321.3 189.4,325.9 184.8,321.3" fill="#fb923c" stroke="#0f172a" stroke-width="1"/>
+<polygon points="241.1,313.9 245.7,318.5 241.1,323.1 236.5,318.5" fill="#fb923c" stroke="#0f172a" stroke-width="1"/>
+<polygon points="292.9,319.9 297.5,324.5 292.9,329.1 288.3,324.5" fill="#fb923c" stroke="#0f172a" stroke-width="1"/>
+<polygon points="344.6,331.3 349.2,335.9 344.6,340.5 340.0,335.9" fill="#fb923c" stroke="#0f172a" stroke-width="1"/>
+<polygon points="396.3,332.7 400.9,337.3 396.3,341.9 391.7,337.3" fill="#fb923c" stroke="#0f172a" stroke-width="1"/>
+<polygon points="448.0,323.6 452.6,328.2 448.0,332.8 443.4,328.2" fill="#fb923c" stroke="#0f172a" stroke-width="1"/>
+<polyline fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7,3" points="86.0,174.1 137.7,258.4 189.4,321.3 241.1,318.5 292.9,324.5 344.6,335.9 396.3,337.3 448.0,328.2"/>
+<polygon points="86.0,169.6 90.2,177.6 81.8,177.6" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+<polygon points="137.7,253.9 141.9,261.9 133.5,261.9" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+<polygon points="189.4,316.8 193.6,324.8 185.2,324.8" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+<polygon points="241.1,314.0 245.3,322.0 236.9,322.0" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+<polygon points="292.9,320.0 297.1,328.0 288.7,328.0" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+<polygon points="344.6,331.4 348.8,339.4 340.4,339.4" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+<polygon points="396.3,332.8 400.5,340.8 392.1,340.8" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+<polygon points="448.0,323.7 452.2,331.7 443.8,331.7" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+<polyline fill="none" stroke="#2dd4bf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3,3" points="86.0,174.1 137.7,258.4 189.4,321.3 241.1,318.5 292.9,324.5 344.6,335.9 396.3,337.3 448.0,328.2"/>
+<circle cx="86.0" cy="174.1" r="4.2" fill="#0f172a" stroke="#2dd4bf" stroke-width="2"/>
+<circle cx="137.7" cy="258.4" r="4.2" fill="#0f172a" stroke="#2dd4bf" stroke-width="2"/>
+<circle cx="189.4" cy="321.3" r="4.2" fill="#0f172a" stroke="#2dd4bf" stroke-width="2"/>
+<circle cx="241.1" cy="318.5" r="4.2" fill="#0f172a" stroke="#2dd4bf" stroke-width="2"/>
+<circle cx="292.9" cy="324.5" r="4.2" fill="#0f172a" stroke="#2dd4bf" stroke-width="2"/>
+<circle cx="344.6" cy="335.9" r="4.2" fill="#0f172a" stroke="#2dd4bf" stroke-width="2"/>
+<circle cx="396.3" cy="337.3" r="4.2" fill="#0f172a" stroke="#2dd4bf" stroke-width="2"/>
+<circle cx="448.0" cy="328.2" r="4.2" fill="#0f172a" stroke="#2dd4bf" stroke-width="2"/>
+<polyline fill="none" stroke="#c084fc" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2,2" points="86.0,174.1 137.7,258.4 189.4,321.3 241.1,318.5 292.9,324.5 344.6,335.9 396.3,337.3 448.0,328.2"/>
+<g stroke="#c084fc" stroke-width="2.1" stroke-linecap="round"><line x1="82.5" y1="170.6" x2="89.5" y2="177.6"/><line x1="89.5" y1="170.6" x2="82.5" y2="177.6"/></g>
+<g stroke="#c084fc" stroke-width="2.1" stroke-linecap="round"><line x1="134.2" y1="254.9" x2="141.2" y2="261.9"/><line x1="141.2" y1="254.9" x2="134.2" y2="261.9"/></g>
+<g stroke="#c084fc" stroke-width="2.1" stroke-linecap="round"><line x1="185.9" y1="317.8" x2="192.9" y2="324.8"/><line x1="192.9" y1="317.8" x2="185.9" y2="324.8"/></g>
+<g stroke="#c084fc" stroke-width="2.1" stroke-linecap="round"><line x1="237.6" y1="315.0" x2="244.6" y2="322.0"/><line x1="244.6" y1="315.0" x2="237.6" y2="322.0"/></g>
+<g stroke="#c084fc" stroke-width="2.1" stroke-linecap="round"><line x1="289.4" y1="321.0" x2="296.4" y2="328.0"/><line x1="296.4" y1="321.0" x2="289.4" y2="328.0"/></g>
+<g stroke="#c084fc" stroke-width="2.1" stroke-linecap="round"><line x1="341.1" y1="332.4" x2="348.1" y2="339.4"/><line x1="348.1" y1="332.4" x2="341.1" y2="339.4"/></g>
+<g stroke="#c084fc" stroke-width="2.1" stroke-linecap="round"><line x1="392.8" y1="333.8" x2="399.8" y2="340.8"/><line x1="399.8" y1="333.8" x2="392.8" y2="340.8"/></g>
+<g stroke="#c084fc" stroke-width="2.1" stroke-linecap="round"><line x1="444.5" y1="324.7" x2="451.5" y2="331.7"/><line x1="451.5" y1="324.7" x2="444.5" y2="331.7"/></g>
+<rect x="492" y="92" width="444" height="316" class="card"/>
+<text x="508" y="116" class="sec">Cuatro en Raya / Connect-4 (6×7 · 6 iteraciones)</text>
+<line x1="554" y1="366.0" x2="916" y2="366.0" class="grid"/>
+<text x="546" y="369.5" text-anchor="end" class="axis">0.20</text>
+<line x1="554" y1="307.5" x2="916" y2="307.5" class="grid"/>
+<text x="546" y="311.0" text-anchor="end" class="axis">0.35</text>
+<line x1="554" y1="249.0" x2="916" y2="249.0" class="grid"/>
+<text x="546" y="252.5" text-anchor="end" class="axis">0.50</text>
+<line x1="554" y1="190.5" x2="916" y2="190.5" class="grid"/>
+<text x="546" y="194.0" text-anchor="end" class="axis">0.65</text>
+<line x1="554" y1="132.0" x2="916" y2="132.0" class="grid"/>
+<text x="546" y="135.5" text-anchor="end" class="axis">0.80</text>
+<line x1="554.0" y1="132" x2="554.0" y2="366" class="grid"/>
+<text x="554.0" y="382" text-anchor="middle" class="axis">1</text>
+<line x1="626.4" y1="132" x2="626.4" y2="366" class="grid"/>
+<text x="626.4" y="382" text-anchor="middle" class="axis">2</text>
+<line x1="698.8" y1="132" x2="698.8" y2="366" class="grid"/>
+<text x="698.8" y="382" text-anchor="middle" class="axis">3</text>
+<line x1="771.2" y1="132" x2="771.2" y2="366" class="grid"/>
+<text x="771.2" y="382" text-anchor="middle" class="axis">4</text>
+<line x1="843.6" y1="132" x2="843.6" y2="366" class="grid"/>
+<text x="843.6" y="382" text-anchor="middle" class="axis">5</text>
+<line x1="916.0" y1="132" x2="916.0" y2="366" class="grid"/>
+<text x="916.0" y="382" text-anchor="middle" class="axis">6</text>
+<line x1="554" y1="132" x2="554" y2="366" class="axline"/>
+<line x1="554" y1="366" x2="916" y2="366" class="axline"/>
+<text x="735.0" y="399" text-anchor="middle" class="axlbl">Iteración de entrenamiento</text>
+<text x="508" y="249.0" text-anchor="middle" transform="rotate(-90 508 249.0)" class="axlbl">Pérdida de valor (MSE)</text>
+<polyline fill="none" stroke="#ef4444" stroke-width="3.0" stroke-linejoin="round" stroke-linecap="round" points="554.0,188.2 626.4,323.4 698.8,223.9 771.2,261.0 843.6,315.3 916.0,306.0"/>
+<circle cx="554.0" cy="188.2" r="4.0" fill="#ef4444" stroke="#0f172a" stroke-width="1"/>
+<circle cx="626.4" cy="323.4" r="4.0" fill="#ef4444" stroke="#0f172a" stroke-width="1"/>
+<circle cx="698.8" cy="223.9" r="4.0" fill="#ef4444" stroke="#0f172a" stroke-width="1"/>
+<circle cx="771.2" cy="261.0" r="4.0" fill="#ef4444" stroke="#0f172a" stroke-width="1"/>
+<circle cx="843.6" cy="315.3" r="4.0" fill="#ef4444" stroke="#0f172a" stroke-width="1"/>
+<circle cx="916.0" cy="306.0" r="4.0" fill="#ef4444" stroke="#0f172a" stroke-width="1"/>
+<polyline fill="none" stroke="#f59e0b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6,3" points="554.0,188.2 626.4,323.4 698.8,223.9 771.2,261.0 843.6,315.3 916.0,306.0"/>
+<rect x="550.7" y="184.9" width="6.6" height="6.6" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<rect x="623.1" y="320.1" width="6.6" height="6.6" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<rect x="695.5" y="220.6" width="6.6" height="6.6" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<rect x="767.9" y="257.7" width="6.6" height="6.6" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<rect x="840.3" y="312.0" width="6.6" height="6.6" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<rect x="912.7" y="302.7" width="6.6" height="6.6" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<polyline fill="none" stroke="#fb923c" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" points="554.0,188.2 626.4,323.4 698.8,223.9 771.2,261.0 843.6,315.3 916.0,306.0"/>
+<polygon points="554.0,183.6 558.6,188.2 554.0,192.8 549.4,188.2" fill="#fb923c" stroke="#0f172a" stroke-width="1"/>
+<polygon points="626.4,318.8 631.0,323.4 626.4,328.0 621.8,323.4" fill="#fb923c" stroke="#0f172a" stroke-width="1"/>
+<polygon points="698.8,219.3 703.4,223.9 698.8,228.5 694.2,223.9" fill="#fb923c" stroke="#0f172a" stroke-width="1"/>
+<polygon points="771.2,256.4 775.8,261.0 771.2,265.6 766.6,261.0" fill="#fb923c" stroke="#0f172a" stroke-width="1"/>
+<polygon points="843.6,310.7 848.2,315.3 843.6,319.9 839.0,315.3" fill="#fb923c" stroke="#0f172a" stroke-width="1"/>
+<polygon points="916.0,301.4 920.6,306.0 916.0,310.6 911.4,306.0" fill="#fb923c" stroke="#0f172a" stroke-width="1"/>
+<polyline fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7,3" points="554.0,188.2 626.4,323.4 698.8,223.9 771.2,261.0 843.6,315.3 916.0,306.0"/>
+<polygon points="554.0,183.7 558.2,191.7 549.8,191.7" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+<polygon points="626.4,318.9 630.6,326.9 622.2,326.9" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+<polygon points="698.8,219.4 703.0,227.4 694.6,227.4" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+<polygon points="771.2,256.5 775.4,264.5 767.0,264.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+<polygon points="843.6,310.8 847.8,318.8 839.4,318.8" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+<polygon points="916.0,301.5 920.2,309.5 911.8,309.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+<polyline fill="none" stroke="#2dd4bf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3,3" points="554.0,188.2 626.4,323.4 698.8,223.9 771.2,261.0 843.6,315.3 916.0,306.0"/>
+<circle cx="554.0" cy="188.2" r="4.2" fill="#0f172a" stroke="#2dd4bf" stroke-width="2"/>
+<circle cx="626.4" cy="323.4" r="4.2" fill="#0f172a" stroke="#2dd4bf" stroke-width="2"/>
+<circle cx="698.8" cy="223.9" r="4.2" fill="#0f172a" stroke="#2dd4bf" stroke-width="2"/>
+<circle cx="771.2" cy="261.0" r="4.2" fill="#0f172a" stroke="#2dd4bf" stroke-width="2"/>
+<circle cx="843.6" cy="315.3" r="4.2" fill="#0f172a" stroke="#2dd4bf" stroke-width="2"/>
+<circle cx="916.0" cy="306.0" r="4.2" fill="#0f172a" stroke="#2dd4bf" stroke-width="2"/>
+<polyline fill="none" stroke="#c084fc" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2,2" points="554.0,188.2 626.4,323.4 698.8,223.9 771.2,261.0 843.6,315.3 916.0,306.0"/>
+<g stroke="#c084fc" stroke-width="2.1" stroke-linecap="round"><line x1="550.5" y1="184.7" x2="557.5" y2="191.7"/><line x1="557.5" y1="184.7" x2="550.5" y2="191.7"/></g>
+<g stroke="#c084fc" stroke-width="2.1" stroke-linecap="round"><line x1="622.9" y1="319.9" x2="629.9" y2="326.9"/><line x1="629.9" y1="319.9" x2="622.9" y2="326.9"/></g>
+<g stroke="#c084fc" stroke-width="2.1" stroke-linecap="round"><line x1="695.3" y1="220.4" x2="702.3" y2="227.4"/><line x1="702.3" y1="220.4" x2="695.3" y2="227.4"/></g>
+<g stroke="#c084fc" stroke-width="2.1" stroke-linecap="round"><line x1="767.7" y1="257.5" x2="774.7" y2="264.5"/><line x1="774.7" y1="257.5" x2="767.7" y2="264.5"/></g>
+<g stroke="#c084fc" stroke-width="2.1" stroke-linecap="round"><line x1="840.1" y1="311.8" x2="847.1" y2="318.8"/><line x1="847.1" y1="311.8" x2="840.1" y2="318.8"/></g>
+<g stroke="#c084fc" stroke-width="2.1" stroke-linecap="round"><line x1="912.5" y1="302.5" x2="919.5" y2="309.5"/><line x1="919.5" y1="302.5" x2="912.5" y2="309.5"/></g>
+<text x="28" y="432" class="note">Nota de paridad: la superposición exacta de los 6 marcadores demuestra idéntica dinámica de aprendizaje en todos los lenguajes.</text>
+</svg>
